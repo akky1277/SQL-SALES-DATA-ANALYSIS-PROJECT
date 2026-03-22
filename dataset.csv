@@ -1,0 +1,31 @@
+order_id,customer_id,customer_name,product_name,category,sales,quantity,order_date
+1001,C001,Alice Johnson,Wireless Mouse,Electronics,29.99,2,2024-01-05
+1002,C002,Bob Smith,Office Chair,Furniture,249.99,1,2024-01-08
+1003,C003,Carol White,Notebook Pack,Stationery,14.99,5,2024-01-10
+1004,C001,Alice Johnson,USB-C Hub,Electronics,49.99,1,2024-01-15
+1005,C004,David Brown,Standing Desk,Furniture,399.99,1,2024-01-18
+1006,C005,Emma Davis,Ballpoint Pens,Stationery,8.99,3,2024-01-22
+1007,C002,Bob Smith,Mechanical Keyboard,Electronics,89.99,1,2024-02-01
+1008,C006,Frank Miller,Bookshelf,Furniture,149.99,1,2024-02-05
+1009,C003,Carol White,Sticky Notes,Stationery,6.99,4,2024-02-07
+1010,C007,Grace Lee,Monitor Stand,Electronics,39.99,2,2024-02-10
+1011,C004,David Brown,Laptop Stand,Electronics,59.99,1,2024-02-14
+1012,C005,Emma Davis,File Cabinet,Furniture,199.99,1,2024-02-19
+1013,C008,Henry Wilson,Webcam,Electronics,79.99,1,2024-02-22
+1014,C001,Alice Johnson,Desk Lamp,Furniture,34.99,2,2024-03-02
+1015,C009,Isla Thomas,Highlighters,Stationery,11.99,3,2024-03-05
+1016,C006,Frank Miller,Bluetooth Speaker,Electronics,69.99,1,2024-03-09
+1017,C007,Grace Lee,Printer Paper,Stationery,22.99,6,2024-03-13
+1018,C010,Jack Harris,Ergonomic Chair,Furniture,329.99,1,2024-03-17
+1019,C002,Bob Smith,External SSD,Electronics,109.99,1,2024-03-20
+1020,C008,Henry Wilson,Whiteboard,Stationery,44.99,1,2024-03-25
+1021,C009,Isla Thomas,Gaming Headset,Electronics,99.99,1,2024-04-01
+1022,C010,Jack Harris,Pen Holder,Stationery,9.99,2,2024-04-04
+1023,C003,Carol White,Bookcase,Furniture,179.99,1,2024-04-08
+1024,C004,David Brown,Wireless Charger,Electronics,34.99,3,2024-04-11
+1025,C005,Emma Davis,Index Cards,Stationery,5.99,5,2024-04-15
+1026,C007,Grace Lee,Coffee Table,Furniture,219.99,1,2024-04-18
+1027,C001,Alice Johnson,Noise Cancelling Headphones,Electronics,149.99,1,2024-04-22
+1028,C006,Frank Miller,Label Maker,Stationery,29.99,1,2024-04-26
+1029,C010,Jack Harris,Smart Plug,Electronics,19.99,4,2024-05-02
+1030,C009,Isla Thomas,Lounge Chair,Furniture,289.99,1,2024-05-07
